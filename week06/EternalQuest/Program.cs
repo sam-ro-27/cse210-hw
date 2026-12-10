@@ -1,4 +1,8 @@
 using System;
+// Creativity: This program exceeds the core requirements by automatically loading
+// goals and score from goals.txt at startup, saving the score as the first line
+// in the file, adding the checklist bonus only when the goal is complete,
+// and showing the score and progress together when listing goals.
 
 class Program
 {
