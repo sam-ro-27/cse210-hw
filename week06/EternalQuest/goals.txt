@@ -1,0 +1,4 @@
+1000
+Run a marathon|Finish a marathon|1000|True
+Read scriptures|Read every day|1000|Eternal
+Attend Temple|Go to the temple|50|500|10|0
